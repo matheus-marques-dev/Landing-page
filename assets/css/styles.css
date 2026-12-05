@@ -132,7 +132,6 @@ p { margin: 0 0 1em; }
 .marquee-list .logo-unimed { height: 34px; max-width: 180px; }
 .marquee-list .logo-paulistao { height: 52px; }
 .marquee-list .logo-renault { height: 60px; max-width: 160px; }
-.marquee-list .others { font-size: 1.15rem; font-weight: 700; color: var(--white); background: var(--blue-900); border-color: var(--blue-900); }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* Passos */
