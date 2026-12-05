@@ -1,0 +1,13 @@
+{
+  "name": "Alarcek Serviços Elétricos",
+  "short_name": "Alarcek",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0b2a7a",
+  "theme_color": "#0b2a7a",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
