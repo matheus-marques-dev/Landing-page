@@ -131,7 +131,7 @@ p { margin: 0 0 1em; }
 .marquee-list img { width: auto; height: 54px; max-width: 160px; object-fit: contain; }
 .marquee-list .logo-unimed { height: 34px; max-width: 180px; }
 .marquee-list .logo-paulistao { height: 52px; }
-.marquee-list .logo-renault { height: 60px; }
+.marquee-list .logo-renault { height: 60px; max-width: 160px; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* Passos */
@@ -222,6 +222,6 @@ p { margin: 0 0 1em; }
   .marquee-list li { min-width: 150px; height: 76px; padding: 0 1.4rem; }
   .marquee-list img { height: 42px; max-width: 130px; }
   .marquee-list .logo-unimed { height: 26px; max-width: 140px; }
-  .marquee-list .logo-renault { height: 48px; }
+  .marquee-list .logo-renault { height: 46px; max-width: 120px; }
   .footer-inner { justify-content: center; text-align: center; }
 }
