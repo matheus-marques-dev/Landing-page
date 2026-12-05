@@ -106,9 +106,8 @@ p { margin: 0 0 1em; }
 
 /* Sobre */
 .about { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3.5rem; align-items: center; }
-.about-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.about-photos img { border-radius: var(--radius); box-shadow: var(--shadow); aspect-ratio: 340 / 475; object-fit: cover; width: 100%; }
-.about-photos img:last-child { margin-top: 2.5rem; }
+.about-photos { justify-self: center; width: min(440px, 100%); }
+.about-photos img { width: 100%; border-radius: 24px; box-shadow: 0 24px 50px rgba(11, 42, 122, .22); border: 6px solid var(--white); }
 .about-text p { color: var(--muted); }
 .checklist { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
 .checklist li { position: relative; padding-left: 1.9rem; font-weight: 600; }
