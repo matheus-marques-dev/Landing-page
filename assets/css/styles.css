@@ -128,6 +128,10 @@ p { margin: 0 0 1em; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 .marquee-list { list-style: none; margin: 0; padding: 0 1.2rem 0 0; display: flex; gap: 1.2rem; }
 .marquee-list li { display: grid; place-items: center; min-width: 200px; height: 96px; padding: 0 2rem; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 6px 18px rgba(11, 42, 122, .08); font-size: 1.6rem; font-weight: 800; letter-spacing: .02em; color: var(--blue-900); white-space: nowrap; }
+.marquee-list img { width: auto; height: 54px; max-width: 160px; object-fit: contain; }
+.marquee-list .logo-unimed { height: 34px; max-width: 180px; }
+.marquee-list .logo-paulistao { height: 52px; }
+.marquee-list .logo-renault { height: 60px; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* Passos */
@@ -215,6 +219,9 @@ p { margin: 0 0 1em; }
   .gallery { grid-template-columns: 1fr; }
   .hero-cta .btn { width: 100%; }
   .map iframe { height: 320px; }
-  .marquee-list li { min-width: 150px; height: 76px; font-size: 1.25rem; padding: 0 1.4rem; }
+  .marquee-list li { min-width: 150px; height: 76px; padding: 0 1.4rem; }
+  .marquee-list img { height: 42px; max-width: 130px; }
+  .marquee-list .logo-unimed { height: 26px; max-width: 140px; }
+  .marquee-list .logo-renault { height: 48px; }
   .footer-inner { justify-content: center; text-align: center; }
 }
